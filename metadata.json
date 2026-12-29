@@ -1,0 +1,6 @@
+{
+  "name": "Dhaka Metro Rail Simulator",
+  "description": "Realistic 3D Dhaka MRT Line-6 elevated metro rail simulator featuring curved viaducts, dynamic Dhaka city traffic, 7 switchable camera angles, detailed interior cabin, day/sunset/night atmosphere, and station passenger boarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

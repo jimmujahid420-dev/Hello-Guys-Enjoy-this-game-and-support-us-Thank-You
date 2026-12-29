@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: #0d1418;
+    color: #f4f7f8;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom crisp tactile range sliders for throttle / brake */
+input[type="range"].mrt-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].mrt-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+input[type="range"].mrt-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 2px solid #0f172a;
+  margin-top: -5px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+input[type="range"].mrt-slider.mrt-throttle::-webkit-slider-thumb {
+  background: #10b981;
+  border-color: #ecfdf5;
+}
+
+input[type="range"].mrt-slider.mrt-brake::-webkit-slider-thumb {
+  background: #ef4444;
+  border-color: #fef2f2;
+}
+
+input[type="range"].mrt-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+input[type="range"].mrt-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #f8fafc;
+  border: 2px solid #0f172a;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+/* Solid/translucent glass-inspired surfaces WITHOUT backdrop-filter so WebGL stays crisp & fast */
+.hud-surface {
+  background: rgba(14, 20, 26, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+}
+
+.hud-surface-strong {
+  background: rgba(12, 18, 24, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+}
+
+.hud-btn {
+  transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease;
+}
+
+.hud-btn:active {
+  transform: scale(0.97);
+}
